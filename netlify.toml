@@ -42,3 +42,9 @@
   to = "/ginnastica-yoga-dolce.html"
   status = 301
   force = true
+
+[[redirects]]
+  from = "/hatha-yoga.html"
+  to = "/kundalini-yoga.html"
+  status = 301
+  force = true

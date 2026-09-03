@@ -2204,3 +2204,155 @@ a.clickable-card:focus-visible {
         hyphens: auto;
     }
 }
+
+/* ==========================================================================
+   CUSTOM RESPONSIVE LAYOUT (CORSI E INSEGNANTI)
+   ========================================================================== */
+
+/* Desktop (sopra 1024px) */
+@media (min-width: 1025px) {
+    .courses-grid {
+        grid-template-columns: repeat(6, 1fr) !important;
+    }
+    .courses-grid > .course-card {
+        grid-column: span 2 !important;
+    }
+    /* Corsi - Prima riga (3) */
+    .courses-grid > .course-card:nth-child(1) { grid-column: 1 / 3 !important; }
+    .courses-grid > .course-card:nth-child(2) { grid-column: 3 / 5 !important; }
+    .courses-grid > .course-card:nth-child(3) { grid-column: 5 / 7 !important; }
+    /* Corsi - Seconda riga (2 centrati) */
+    .courses-grid > .course-card:nth-child(4) { grid-column: 2 / 4 !important; }
+    .courses-grid > .course-card:nth-child(5) { grid-column: 4 / 6 !important; }
+    /* Corsi - Terza riga (3) */
+    .courses-grid > .course-card:nth-child(6) { grid-column: 1 / 3 !important; }
+    .courses-grid > .course-card:nth-child(7) { grid-column: 3 / 5 !important; }
+    .courses-grid > .course-card:nth-child(8) { grid-column: 5 / 7 !important; }
+    /* Corsi - Quarta riga (2 centrati) */
+    .courses-grid > .course-card:nth-child(9) { grid-column: 2 / 4 !important; }
+    .courses-grid > .course-card:nth-child(10) { grid-column: 4 / 6 !important; }
+
+    .teachers-grid {
+        grid-template-columns: repeat(6, 1fr) !important;
+        max-width: 1200px !important;
+    }
+    .teachers-grid > .teacher-card {
+        grid-column: span 2 !important;
+    }
+    /* Insegnanti - Prima riga (3) */
+    .teachers-grid > .teacher-card:nth-child(1) { grid-column: 1 / 3 !important; }
+    .teachers-grid > .teacher-card:nth-child(2) { grid-column: 3 / 5 !important; }
+    .teachers-grid > .teacher-card:nth-child(3) { grid-column: 5 / 7 !important; }
+    /* Insegnanti - Seconda riga (2 centrati) */
+    .teachers-grid > .teacher-card:nth-child(4) { grid-column: 2 / 4 !important; }
+    .teachers-grid > .teacher-card:nth-child(5) { grid-column: 4 / 6 !important; }
+}
+
+/* Tablet (769px - 1024px) */
+@media (min-width: 769px) and (max-width: 1024px) {
+    .courses-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+    }
+    .courses-grid > .course-card {
+        grid-column: auto !important;
+    }
+    .teachers-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        max-width: 100% !important;
+    }
+    .teachers-grid > .teacher-card {
+        grid-column: auto !important;
+        max-width: none !important;
+    }
+    /* Sara (quinta) al centro */
+    .teachers-grid > .teacher-card:nth-child(5) {
+        grid-column: 1 / -1 !important;
+        justify-self: center !important;
+        width: calc(50% - 1rem) !important;
+    }
+}
+
+/* Mobile (fino a 768px) */
+@media (max-width: 768px) {
+    .courses-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+    }
+    .courses-grid > .course-card {
+        grid-column: 1 / -1 !important;
+    }
+    .courses-grid > .course-card .course-image {
+        height: 185px !important;
+    }
+    .courses-grid > .course-card .course-image img {
+        height: 100% !important;
+        object-fit: cover !important;
+    }
+    .courses-grid > .course-card .course-content {
+        padding: 1.5rem !important;
+    }
+    .courses-grid > .course-card .course-desc {
+        display: -webkit-box !important;
+        -webkit-line-clamp: 4 !important;
+        -webkit-box-orient: vertical !important;
+        overflow: hidden !important;
+    }
+
+    .teachers-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+    }
+    .teachers-grid > .teacher-card {
+        grid-column: 1 / -1 !important;
+        flex-direction: row !important;
+        align-items: center !important;
+        text-align: left !important;
+        padding: 1.5rem !important;
+        max-width: 100% !important;
+    }
+    .teachers-grid > .teacher-card .teacher-image {
+        flex-shrink: 0 !important;
+        width: 95px !important;
+        height: 95px !important;
+        margin-right: 1.5rem !important;
+        margin-bottom: 0 !important;
+    }
+    .teachers-grid > .teacher-card .teacher-info {
+        display: flex !important;
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        flex-grow: 1 !important;
+        width: calc(100% - 95px - 1.5rem) !important;
+    }
+    .teachers-grid > .teacher-card .teacher-desc {
+        display: -webkit-box !important;
+        -webkit-line-clamp: 3 !important;
+        -webkit-box-orient: vertical !important;
+        overflow: hidden !important;
+        margin-bottom: 0.5rem !important;
+    }
+    .teachers-grid > .teacher-card .teacher-more {
+        margin-top: auto !important;
+    }
+}
+
+/* Small Mobile (sotto 380px) */
+@media (max-width: 379px) {
+    .teachers-grid > .teacher-card {
+        padding: 1rem !important;
+    }
+    .teachers-grid > .teacher-card .teacher-image {
+        width: 70px !important;
+        height: 70px !important;
+        margin-right: 1rem !important;
+    }
+    .teachers-grid > .teacher-card .teacher-info {
+        width: calc(100% - 70px - 1rem) !important;
+    }
+    .courses-grid > .course-card .course-content {
+        padding: 1rem !important;
+    }
+    .courses-grid > .course-card .course-image {
+        height: 160px !important;
+    }
+}

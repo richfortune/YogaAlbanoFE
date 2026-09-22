@@ -38,6 +38,95 @@
     
     <!-- Stylesheet -->
     <link rel="stylesheet" href="style.css?v=6">
+
+    <!-- Dati strutturati del corso -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://www.yogaalbano.it/power-yoga.html#webpage",
+                "url": "https://www.yogaalbano.it/power-yoga.html",
+                "name": "Power Yoga ad Albano Laziale | YogaAlbano",
+                "description": "Corso di Power Yoga ad Albano Laziale: una pratica dinamica e adattabile che unisce forza, mobilità, equilibrio e controllo del respiro.",
+                "inLanguage": "it-IT",
+                "isPartOf": {
+                    "@id": "https://www.yogaalbano.it/#website"
+                },
+                "mainEntity": {
+                    "@id": "https://www.yogaalbano.it/power-yoga.html#corso"
+                }
+            },
+            {
+                "@type": "WebSite",
+                "@id": "https://www.yogaalbano.it/#website",
+                "url": "https://www.yogaalbano.it/",
+                "name": "YogaAlbano",
+                "inLanguage": "it-IT"
+            },
+            {
+                "@type": "Course",
+                "@id": "https://www.yogaalbano.it/power-yoga.html#corso",
+                "name": "Corso di Power Yoga ad Albano Laziale",
+                "description": "Pratica dinamica di intensità medio-alta che unisce forza, flessibilità e respiro in sequenze fluide e consapevoli. La lezione dura 75 minuti ed è adattabile a diversi livelli.",
+                "url": "https://www.yogaalbano.it/power-yoga.html",
+                "inLanguage": "it-IT",
+                "provider": {
+                    "@id": "https://www.yogaalbano.it/#studio"
+                },
+                "hasCourseInstance": {
+                    "@type": "CourseInstance",
+                    "name": "Power Yoga – lunedì e mercoledì",
+                    "courseMode": "In presenza",
+                    "duration": "PT75M",
+                    "location": {
+                        "@id": "https://www.yogaalbano.it/#studio"
+                    },
+                    "instructor": {
+                        "@id": "https://www.yogaalbano.it/power-yoga.html#christian-agresta"
+                    },
+                    "courseSchedule": {
+                        "@type": "Schedule",
+                        "repeatFrequency": "P1W",
+                        "byDay": [
+                            "https://schema.org/Monday",
+                            "https://schema.org/Wednesday"
+                        ],
+                        "startTime": "19:30:00",
+                        "endTime": "20:45:00",
+                        "scheduleTimezone": "Europe/Rome"
+                    }
+                }
+            },
+            {
+                "@type": "SportsActivityLocation",
+                "@id": "https://www.yogaalbano.it/#studio",
+                "name": "YogaAlbano",
+                "url": "https://www.yogaalbano.it/",
+                "areaServed": [
+                    {
+                        "@type": "City",
+                        "name": "Albano Laziale"
+                    },
+                    {
+                        "@type": "AdministrativeArea",
+                        "name": "Castelli Romani"
+                    }
+                ]
+            },
+            {
+                "@type": "Person",
+                "@id": "https://www.yogaalbano.it/power-yoga.html#christian-agresta",
+                "name": "Christian Agresta",
+                "jobTitle": "Insegnante di Power Yoga e Hatha Flow",
+                "worksFor": {
+                    "@id": "https://www.yogaalbano.it/#studio"
+                }
+            }
+        ]
+    }
+    </script>
 </head>
 <body>
 
@@ -70,7 +159,7 @@
         </div>
         <div class="container course-hero__container">
             <div class="course-hero__content fade-in">
-                <h1 class="course-hero__title">Power Yoga</h1>
+                <h1 class="course-hero__title">Power Yoga ad Albano Laziale</h1>
                 <p class="course-hero__subtitle">Forza in movimento</p>
                 <p class="course-hero__description">Una pratica energica per allenare il corpo, liberare la mente e ritrovare presenza.</p>
                 <a href="https://wa.me/393492523884?text=Ciao%2C%20vorrei%20ricevere%20informazioni%20sul%20corso%20di%20Power%20Yoga." target="_blank" rel="noopener noreferrer" class="btn btn-primary course-hero__btn">
@@ -104,7 +193,28 @@
         </div>
     </section>
 
-    <!-- 4. PRESENTAZIONE -->
+    <!-- 4. IL CORSO IN BREVE -->
+    <section class="section course-presentation" aria-labelledby="corso-in-breve">
+        <div class="container">
+            <div class="grid-2-col align-center">
+                <div class="course-presentation__content reveal-up">
+                    <h2 class="section-title" id="corso-in-breve">Il corso in breve</h2>
+                    <h3>Cos'è il Power Yoga?</h3>
+                    <p class="paragraph">È una pratica dinamica che combina forza, mobilità, equilibrio e controllo del respiro attraverso sequenze fluide e consapevoli.</p>
+                    <h3>A chi è adatto?</h3>
+                    <p class="paragraph">Le lezioni sono adattabili a diversi livelli. Durante la pratica vengono proposte varianti delle posizioni, nel rispetto dell'esperienza e delle possibilità individuali.</p>
+                </div>
+                <div class="course-presentation__content reveal-up">
+                    <h3>Dove si svolge il corso?</h3>
+                    <p class="paragraph">Il corso si svolge in presenza presso YogaAlbano, ad Albano Laziale, nel cuore dei Castelli Romani.</p>
+                    <h3>Quando si svolge?</h3>
+                    <p class="paragraph">Le lezioni si tengono il lunedì e il mercoledì dalle 19:30 alle 20:45 e durano 75 minuti.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PRESENTAZIONE -->
     <section class="section course-presentation">
         <div class="container">
             <div class="grid-2-col align-center">

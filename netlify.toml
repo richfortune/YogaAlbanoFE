@@ -26,25 +26,4 @@
     Referrer-Policy = "strict-origin-when-cross-origin"
     Permissions-Policy = "camera=(), microphone=(), geolocation=()"
 
-# REDIRECTS SETUP (Optional/Safe Template)
-# Se conosci il sottodominio Netlify ufficiale (es. yogaalbano.netlify.app),
-# scommenta le righe sottostanti per forzare il redirect al dominio canonico:
-#
-# [[redirects]]
-#   from = "https://yogaalbano.netlify.app/*"
-#   to = "https://www.yogaalbano.it/:splat"
-#   status = 301
-#   force = true
-
-
-[[redirects]]
-  from = "/yoga-sulla-sedia.html"
-  to = "/ginnastica-yoga-dolce.html"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/hatha-yoga.html"
-  to = "/kundalini-yoga.html"
-  status = 301
-  force = true
+# Le regole di reindirizzamento sono in _redirects.

@@ -2356,3 +2356,196 @@ a.clickable-card:focus-visible {
         height: 160px !important;
     }
 }
+
+/* ==========================================================
+   POWER YOGA - FASCIA INFORMATIVA
+   ========================================================== */
+
+.power-info {
+    background-color: #E4EBE3;
+    padding: 3.5rem 0;
+    color: var(--color-sage-dark);
+}
+
+.power-info__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: start;
+}
+
+.power-info__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0.5rem 1rem;
+    min-width: 0;
+}
+
+.power-info__item:not(:last-child) {
+    border-right: 1px solid rgba(60, 82, 70, 0.18);
+}
+
+/* Icone */
+
+.power-info__item svg {
+    width: 36px;
+    height: 36px;
+    margin-bottom: 0.9rem;
+    fill: none;
+    stroke: var(--color-sage);
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 0.3s ease;
+}
+
+.power-info__item:hover svg {
+    transform: translateY(-4px);
+}
+
+/* Titoli */
+
+.power-info__item h3 {
+    font-family: var(--font-heading);
+    font-size: 1.65rem;
+    font-weight: 600;
+    color: var(--color-sage-dark);
+    margin: 0 0 0.4rem;
+    line-height: 1.2;
+}
+
+/* Testi */
+
+.power-info__item p {
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-text);
+    margin: 0;
+    line-height: 1.6;
+}
+
+.power-info__item span,
+.power-info__item a {
+    font-family: var(--font-body);
+    font-size: 0.83rem;
+    color: var(--color-sage-dark);
+    margin-top: 0.3rem;
+    line-height: 1.5;
+}
+
+.power-info__item a {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.3s ease;
+}
+
+.power-info__item a:hover {
+    color: var(--color-text);
+}
+
+/* Testo territoriale */
+
+.power-info__location {
+    max-width: 760px;
+    margin: 2rem auto 0;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(60, 82, 70, 0.18);
+    text-align: center;
+    font-family: var(--font-body);
+    font-size: 0.9rem;
+    font-weight: 400;
+    line-height: 1.8;
+    color: var(--color-sage-dark);
+}
+
+/* Tablet e smartphone */
+
+@media (max-width: 768px) {
+
+    .power-info {
+        padding: 2.5rem 0;
+    }
+
+    .power-info__grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        row-gap: 2rem;
+    }
+
+    .power-info__item {
+        padding: 0.25rem 0.5rem;
+    }
+
+    .power-info__item:nth-child(even) {
+        border-right: none;
+    }
+
+    .power-info__item svg {
+        width: 30px;
+        height: 30px;
+        margin-bottom: 0.65rem;
+    }
+
+    .power-info__item h3 {
+        font-size: 1.4rem;
+    }
+
+    .power-info__item p {
+        font-size: 0.88rem;
+    }
+
+    .power-info__item span,
+    .power-info__item a {
+        font-size: 0.78rem;
+    }
+
+    .power-info__location {
+        font-size: 0.85rem;
+        line-height: 1.7;
+        margin-top: 1.75rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .power-info__item:hover svg {
+        transform: none;
+    }
+}
+
+/* POWER YOGA - VERSIONE VERDE SCURO */
+
+.power-info {
+    background-color: var(--color-sage-dark);
+    color: var(--color-beige);
+}
+
+.power-info__item svg {
+    stroke: var(--color-beige);
+}
+
+.power-info__item h3 {
+    color: var(--color-beige);
+}
+
+.power-info__item p {
+    color: var(--color-white);
+}
+
+.power-info__item span,
+.power-info__item a {
+    color: rgba(249, 246, 240, 0.85);
+}
+
+.power-info__item a:hover {
+    color: var(--color-white);
+}
+
+.power-info__item:not(:last-child) {
+    border-right-color: rgba(255, 255, 255, 0.20);
+}
+
+.power-info__location {
+    color: rgba(249, 246, 240, 0.85);
+    border-top-color: rgba(255, 255, 255, 0.20);
+}
